@@ -42,6 +42,3 @@ next-env.d.ts
 
 # IDE
 .idea/
-
-# shrimp task manager 데이터 (별도 git 저장소)
-shrimp_data/
